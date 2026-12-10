@@ -55,6 +55,14 @@
     "title": "Establishes certain electric vehicle supply equipment development processes and standards concerning public health and safety; removes certain existing approval requirements while preserving applicable safety and inspection standards.",
     "url": "https://openstates.org/nj/bills/222/A4530/"
   },
+  "ocd-bill/38be427f-0688-418d-9bdc-9ef47c8c6333": {
+    "identifier": "A 7633",
+    "jurisdiction": "New York",
+    "latest_action": "DELIVERED TO GOVERNOR",
+    "latest_date": "2026-12-08",
+    "title": "Relates to electric charging station fee transparency",
+    "url": "https://openstates.org/ny/bills/2025-2026/A7633/"
+  },
   "ocd-bill/5dbadbe7-2a5b-4a7c-95e9-221db74a947c": {
     "identifier": "A 1012",
     "jurisdiction": "New York",
@@ -78,6 +86,14 @@
     "latest_date": "2026-08-06",
     "title": "An Act establishing a temporary moratorium on large scale photovoltaic installations and battery energy storage systems (BESS) in the town of Becket",
     "url": "https://openstates.org/ma/bills/194th/H5641/"
+  },
+  "ocd-bill/c09ef138-baa3-4684-bfb6-ca29dd409f19": {
+    "identifier": "SB 489",
+    "jurisdiction": "Texas",
+    "latest_action": "Filed",
+    "latest_date": "2026-12-09",
+    "title": "Relating to a fee charged by the Texas Department of Licensing and Regulation on each commercial transaction for electric vehicle charging and the deposit of that money to the state highway fund; authorizing a fee.",
+    "url": "https://openstates.org/tx/bills/90R/SB489/"
   },
   "ocd-bill/cd65c3ac-335e-4bfd-a1f3-438bfb1f00b6": {
     "identifier": "SB 106",
